@@ -34,7 +34,7 @@ export function getToonGradient(steps = 3): THREE.DataTexture {
   for (let i = 0; i < key; i++) {
     // Lift the darkest band so shadowed faces keep their local color.
     const t = i / (key - 1);
-    data[i] = Math.round((0.34 + 0.66 * t) * 255);
+    data[i] = Math.round((0.50 + 0.50 * t) * 255);
   }
   const texture = new THREE.DataTexture(data, key, 1, THREE.RedFormat);
   texture.minFilter = THREE.NearestFilter;
@@ -59,10 +59,11 @@ export function createToonMaterial(
     side: opts.side ?? THREE.FrontSide,
     vertexColors: opts.vertexColors ?? false,
     map: opts.map ?? null,
-    flatShading: opts.flatShading ?? false,
     depthWrite: opts.depthWrite ?? true,
     fog: opts.fog ?? true,
   });
+  // r188's renderer still supports flat shading, but its toon material types omit it.
+  (material as THREE.MeshToonMaterial & { flatShading: boolean }).flatShading = opts.flatShading ?? false;
   material.name = 'brickfall-toon';
   return material;
 }

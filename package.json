@@ -10,7 +10,8 @@
     "preview": "vite preview --host 127.0.0.1 --port 4173",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:e2e": "node tests/e2e.mjs"
+    "test:e2e": "node tests/e2e.mjs",
+    "test:qa": "node tests/qa/qa.mjs"
   },
   "dependencies": {
     "@fontsource/barlow-condensed": "^6.0.2",
