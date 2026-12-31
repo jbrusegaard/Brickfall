@@ -3,6 +3,5 @@ dist
 .npm-cache
 .vite
 test-results
-screenshots
 *.log
 .DS_Store

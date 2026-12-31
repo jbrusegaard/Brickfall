@@ -1,0 +1,267 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "BRICKFALL final QA visual review",
+  "platform": "web",
+  "sources": [
+    {
+      "path": "src/world/Buildings.ts",
+      "sha256": "94cc4b13963c7491ac4fed27a8a352a2945dbf9fc9df509c76d86c4c998a6fa5"
+    },
+    {
+      "path": "src/world/city/sky.ts",
+      "sha256": "6e125077f897e9c27ec6240e2020f8ccc8d5a78fcf0fcd918e5a8721adcfa9b5"
+    },
+    {
+      "path": "src/world/city/environment.ts",
+      "sha256": "5f7b37653aa204daaa3bd74e1f0a76c3779de81f4231b078a057ab0e71f5c555"
+    },
+    {
+      "path": "src/render/materials.ts",
+      "sha256": "ea22fc0798cd095da731a6eeef045005a27eaadbda334df5eff5c3299cb959cb"
+    },
+    {
+      "path": "src/game/Game.ts",
+      "sha256": "d687f7f1f6b75b4b9c9e8f88c74c5718bf8d36dfbb3e5e250be6d3f011f88fa6"
+    },
+    {
+      "path": "docs/DESIGN.md",
+      "sha256": "8608a5a4fe72c52dffe003532c9588fb6ca38e2f981ffc5b09258c992b5d053c"
+    }
+  ],
+  "comparison": {
+    "mode": "existing-system",
+    "target": {
+      "path": "../../docs/DESIGN.md",
+      "kind": "document",
+      "sha256": "8608a5a4fe72c52dffe003532c9588fb6ca38e2f981ffc5b09258c992b5d053c"
+    }
+  },
+  "requiredChecks": [
+    {
+      "id": "title",
+      "kind": "visual"
+    },
+    {
+      "id": "spawn",
+      "kind": "visual"
+    },
+    {
+      "id": "interior",
+      "kind": "visual"
+    },
+    {
+      "id": "rocket-camera",
+      "kind": "interaction"
+    },
+    {
+      "id": "collapse-visual",
+      "kind": "interaction"
+    },
+    {
+      "id": "pause",
+      "kind": "visual"
+    },
+    {
+      "id": "hud-1280",
+      "kind": "visual"
+    },
+    {
+      "id": "hud-1920",
+      "kind": "visual"
+    }
+  ],
+  "checks": [
+    {
+      "id": "title",
+      "status": "pass",
+      "state": "title",
+      "environment": {
+        "kind": "browser",
+        "name": "Google Chrome headless with Metal",
+        "width": 1440,
+        "height": 900
+      },
+      "observed": "Poster title and live city render with readable controls.",
+      "steps": [
+        "Open the title screen.",
+        "Capture 1440x900."
+      ],
+      "artifacts": [
+        {
+          "path": "01-title.png",
+          "kind": "image",
+          "sha256": "928c5075fe8ff6a47d1caca60f7f36ca600e9ec7f671155f1956b96db8eae8fa"
+        }
+      ]
+    },
+    {
+      "id": "spawn",
+      "status": "pass",
+      "state": "playing spawn",
+      "environment": {
+        "kind": "browser",
+        "name": "Google Chrome headless with Metal",
+        "width": 1440,
+        "height": 900
+      },
+      "observed": "Facade color and lighting are legible after the art fix.",
+      "steps": [
+        "Start the game.",
+        "Capture the spawn view."
+      ],
+      "artifacts": [
+        {
+          "path": "02-playing-start.png",
+          "kind": "image",
+          "sha256": "2a32d784ea958e78edac3676dda8bb3ad977f16fb93223847db36567ce1f2461"
+        }
+      ]
+    },
+    {
+      "id": "interior",
+      "status": "pass",
+      "state": "Meridian interior",
+      "environment": {
+        "kind": "browser",
+        "name": "Google Chrome headless with Metal",
+        "width": 1440,
+        "height": 900
+      },
+      "observed": "Interior surfaces and HUD remain readable.",
+      "steps": [
+        "Enter The Meridian through the south door.",
+        "Capture the interior."
+      ],
+      "artifacts": [
+        {
+          "path": "04-meridian-interior.png",
+          "kind": "image",
+          "sha256": "d39a3fb26953e4a2c7ff3d81ce214ceb2d28afc5dc7ebf40e00152f4c7c1d420"
+        }
+      ]
+    },
+    {
+      "id": "rocket-camera",
+      "status": "fail",
+      "state": "close-range rocket impact",
+      "environment": {
+        "kind": "browser",
+        "name": "Google Chrome headless with Metal",
+        "width": 1440,
+        "height": 900
+      },
+      "observed": "A foreground column occludes much of the viewport. Normal-play frequency is unverified.",
+      "steps": [
+        "Select weapon 3.",
+        "Teleport to -10.62, 0, 15.7 with yaw 0.",
+        "Set pitch to 0.075 and fire."
+      ],
+      "artifacts": [
+        {
+          "path": "08-rocket-impact.png",
+          "kind": "image",
+          "sha256": "17339dd67bb3292a0a2bf038a55f1c08b27d27c30bf34709d7bf40b01d7fd84a"
+        }
+      ]
+    },
+    {
+      "id": "collapse-visual",
+      "status": "fail",
+      "state": "Meridian rubble",
+      "environment": {
+        "kind": "browser",
+        "name": "Google Chrome headless with Metal",
+        "width": 1440,
+        "height": 900
+      },
+      "observed": "Thin members extend far above the pile. Per-body dimensions are unavailable.",
+      "steps": [
+        "Collapse building 0.",
+        "Advance 6 seconds.",
+        "Capture the rubble view."
+      ],
+      "artifacts": [
+        {
+          "path": "12-rubble.png",
+          "kind": "image",
+          "sha256": "34dfc2583ab1039c368d8476e1a24fedb6a7dce28ef4d905d4c612ad0b23ff29"
+        }
+      ]
+    },
+    {
+      "id": "pause",
+      "status": "pass",
+      "state": "paused",
+      "environment": {
+        "kind": "browser",
+        "name": "Google Chrome headless with Metal",
+        "width": 1440,
+        "height": 900
+      },
+      "observed": "Pause panel and settings fit the viewport.",
+      "steps": [
+        "Press P.",
+        "Capture the pause panel."
+      ],
+      "artifacts": [
+        {
+          "path": "15-paused.png",
+          "kind": "image",
+          "sha256": "c83744db31faf4a44e64638bb3bf9712ca85ae96149f06ada6c00efdda927ba1"
+        }
+      ]
+    },
+    {
+      "id": "hud-1280",
+      "status": "pass",
+      "state": "playing HUD",
+      "environment": {
+        "kind": "browser",
+        "name": "Google Chrome headless with Metal",
+        "width": 1280,
+        "height": 800
+      },
+      "observed": "No page overflow or measured HUD clipping.",
+      "steps": [
+        "Set viewport to 1280x800.",
+        "Capture the HUD."
+      ],
+      "artifacts": [
+        {
+          "path": "17-hud-1280.png",
+          "kind": "image",
+          "sha256": "3f8f041b2703afb8b7231e64b0de8b9c6e2f023a0c510bd59a54a5a2b7b7bc7e"
+        }
+      ]
+    },
+    {
+      "id": "hud-1920",
+      "status": "pass",
+      "state": "playing HUD",
+      "environment": {
+        "kind": "browser",
+        "name": "Google Chrome headless with Metal",
+        "width": 1920,
+        "height": 1080
+      },
+      "observed": "No page overflow or measured HUD clipping.",
+      "steps": [
+        "Set viewport to 1920x1080.",
+        "Capture the HUD."
+      ],
+      "artifacts": [
+        {
+          "path": "18-hud-1920.png",
+          "kind": "image",
+          "sha256": "48c7eddcee6f33f933935594b3835c6b7dce9d5660e5bbdf1e040e2b0403415f"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "M1 collapse member dimensions and silhouettes need manual review.",
+    "M2 camera occlusion needs normal-play reproduction.",
+    "L1 total scene render complexity is unavailable from the debug bridge.",
+    "Audible audio and extended NPC behavior were not verified."
+  ]
+}

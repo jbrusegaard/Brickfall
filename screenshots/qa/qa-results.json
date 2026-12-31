@@ -1,0 +1,1116 @@
+{
+  "baseUrl": "http://127.0.0.1:5173",
+  "generatedAt": "2026-12-31T18:00:41.554Z",
+  "summary": {
+    "passed": 73,
+    "failed": 0,
+    "informational": 4
+  },
+  "results": [
+    {
+      "name": "title screen renders BRICKFALL",
+      "ok": true,
+      "detail": {
+        "text": "D09 / BF\n18:42 / GH\nBF\nMUNICIPAL DEMOLITION DIVISION\nBRICKFALL\n\nOWN THE STREETS.\nLEVEL THE SKYLINE.\n"
+      }
+    },
+    {
+      "name": "WebGL canvas exists",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "title has no console errors",
+      "ok": true,
+      "detail": {
+        "consoleErrors": [],
+        "pageErrors": []
+      }
+    },
+    {
+      "name": "start enters playing state",
+      "ok": true,
+      "detail": {
+        "screen": "playing"
+      }
+    },
+    {
+      "name": "HUD appears with three weapons",
+      "ok": true,
+      "detail": {
+        "weapons": [
+          "sidearm",
+          "rifle",
+          "rocket"
+        ]
+      }
+    },
+    {
+      "name": "pointer lock after start",
+      "ok": true,
+      "detail": {
+        "pointerLocked": true
+      }
+    },
+    {
+      "name": "W moves the player",
+      "ok": true,
+      "detail": {
+        "movedMeters": 4.47
+      }
+    },
+    {
+      "name": "D strafes the player",
+      "ok": true,
+      "detail": {
+        "before": {
+          "x": 2.5,
+          "y": 0,
+          "z": 24.527827182695937
+        },
+        "after": {
+          "x": 5.138845053827266,
+          "y": 0,
+          "z": 24.525181178218986
+        }
+      }
+    },
+    {
+      "name": "Shift sprint is active",
+      "ok": true,
+      "detail": {
+        "sprinting": true
+      }
+    },
+    {
+      "name": "jump leaves the ground and lands",
+      "ok": true,
+      "detail": {
+        "jumpY": 0.7287499999999997,
+        "landedY": 0,
+        "onGround": true
+      }
+    },
+    {
+      "name": "facade blocks walking through a wall",
+      "ok": true,
+      "detail": {
+        "position": {
+          "x": 10,
+          "y": 0,
+          "z": 9.421
+        },
+        "insideBuildingId": null
+      }
+    },
+    {
+      "name": "enter The Meridian through south door",
+      "ok": true,
+      "detail": {
+        "insideBuildingId": 0,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 4.793785030754145
+        }
+      }
+    },
+    {
+      "name": "Meridian stairs reach the upper floor",
+      "ok": true,
+      "detail": {
+        "position": {
+          "x": -8.21059903027456,
+          "y": 4.6,
+          "z": -15.8
+        },
+        "insideBuildingId": 0
+      }
+    },
+    {
+      "name": "upper floor slab supports the player",
+      "ok": true,
+      "detail": {
+        "position": {
+          "x": -10.5,
+          "y": 4.6,
+          "z": -15.8
+        },
+        "onGround": true
+      }
+    },
+    {
+      "name": "enter a second building",
+      "ok": true,
+      "detail": {
+        "insideBuildingId": 2,
+        "expected": 2
+      }
+    },
+    {
+      "name": "weapon slot 1 selects sidearm",
+      "ok": true,
+      "detail": {
+        "activeWeapon": "sidearm"
+      }
+    },
+    {
+      "name": "weapon slot 2 selects rifle",
+      "ok": true,
+      "detail": {
+        "activeWeapon": "rifle"
+      }
+    },
+    {
+      "name": "weapon slot 3 selects rocket",
+      "ok": true,
+      "detail": {
+        "activeWeapon": "rocket"
+      }
+    },
+    {
+      "name": "sidearm fires and decrements ammo",
+      "ok": true,
+      "detail": {
+        "shotsBefore": 0,
+        "shotsAfter": 1,
+        "ammoBefore": 12,
+        "ammoAfter": 11
+      }
+    },
+    {
+      "name": "rifle automatic fire and ammo decrement",
+      "ok": true,
+      "detail": {
+        "shotsBefore": 1,
+        "shotsAfter": 7,
+        "ammoBefore": 30,
+        "ammoAfter": 24,
+        "hitMarkerSeen": true
+      }
+    },
+    {
+      "name": "crosshair hit marker appears on a hit",
+      "ok": true,
+      "detail": {
+        "crosshair": {
+          "spread": 0.02,
+          "aiming": false,
+          "hitMarker": false,
+          "hitMarkerTone": "armor"
+        }
+      }
+    },
+    {
+      "name": "R starts reload",
+      "ok": true,
+      "detail": {
+        "reloading": true,
+        "progress": 0.06666666666666643
+      }
+    },
+    {
+      "name": "reload refills the magazine",
+      "ok": true,
+      "detail": {
+        "ammo": 30
+      }
+    },
+    {
+      "name": "rocket 1 impacts south ground column 8",
+      "ok": true,
+      "detail": {
+        "column": {
+          "id": 8,
+          "x": -10.62,
+          "z": 8.699999999999996
+        },
+        "pitch": 0.075,
+        "shotsBefore": 7,
+        "shotsAfter": 8,
+        "explosionsBefore": 0,
+        "explosionsAfter": 1,
+        "rocketsInFlight": 0
+      }
+    },
+    {
+      "name": "rocket impact damages structure",
+      "ok": true,
+      "detail": {
+        "destroyedBefore": 0,
+        "destroyedAfter": 46,
+        "detachedBefore": 0,
+        "detachedAfter": 3
+      }
+    },
+    {
+      "name": "rocket 2 impacts south ground column 12",
+      "ok": true,
+      "detail": {
+        "column": {
+          "id": 12,
+          "x": -3.539999999999999,
+          "z": 8.699999999999996
+        },
+        "pitch": 0.075,
+        "shotsBefore": 8,
+        "shotsAfter": 9,
+        "explosionsBefore": 1,
+        "explosionsAfter": 2,
+        "rocketsInFlight": 0
+      }
+    },
+    {
+      "name": "rocket 3 impacts south ground column 16",
+      "ok": true,
+      "detail": {
+        "column": {
+          "id": 16,
+          "x": 3.539999999999999,
+          "z": 8.699999999999996
+        },
+        "pitch": 0.075,
+        "shotsBefore": 9,
+        "shotsAfter": 10,
+        "explosionsBefore": 2,
+        "explosionsAfter": 3,
+        "rocketsInFlight": 0
+      }
+    },
+    {
+      "name": "rocket 4 impacts south ground column 20",
+      "ok": true,
+      "detail": {
+        "column": {
+          "id": 20,
+          "x": 10.620000000000001,
+          "z": 8.699999999999996
+        },
+        "pitch": 0.075,
+        "shotsBefore": 10,
+        "shotsAfter": 11,
+        "explosionsBefore": 3,
+        "explosionsAfter": 4,
+        "rocketsInFlight": 0
+      }
+    },
+    {
+      "name": "rocket-only collapse result",
+      "ok": null,
+      "detail": {
+        "shotsFired": 11,
+        "explosionsProcessed": 4,
+        "meridianDamage": 0.7313253012048193,
+        "collapsing": false,
+        "collapsed": true,
+        "leveled": true
+      }
+    },
+    {
+      "name": "real rockets can collapse The Meridian",
+      "ok": true,
+      "detail": {
+        "damage": 0.7313253012048193,
+        "collapsing": false,
+        "collapsed": true,
+        "leveled": true
+      }
+    },
+    {
+      "name": "debug explosion damages The Meridian",
+      "ok": true,
+      "detail": {
+        "destroyedBefore": 0,
+        "destroyedAfter": 50,
+        "detachedBefore": 0,
+        "detachedAfter": 161
+      }
+    },
+    {
+      "name": "explosion increments explosion counter",
+      "ok": true,
+      "detail": {
+        "before": 0,
+        "after": 1
+      }
+    },
+    {
+      "name": "blast leaves other buildings untouched",
+      "ok": true,
+      "detail": {
+        "collateral": []
+      }
+    },
+    {
+      "name": "collapseStart is registered",
+      "ok": true,
+      "detail": {
+        "collapseCount": 1,
+        "notifications": [
+          "COLLAPSE IN PROGRESS",
+          "OBJECTIVE COMPLETE",
+          "BUILDING LEVELED",
+          "OBJECTIVE COMPLETE"
+        ]
+      }
+    },
+    {
+      "name": "Meridian collapses and levels",
+      "ok": true,
+      "detail": {
+        "damage": 0.9313253012048193,
+        "collapsed": true,
+        "leveled": true
+      }
+    },
+    {
+      "name": "collapsed event and debris are present",
+      "ok": true,
+      "detail": {
+        "leveledBuildings": [
+          0
+        ],
+        "chunksDetached": 701,
+        "activeDebris": 773
+      }
+    },
+    {
+      "name": "collapse objectives and notifications update",
+      "ok": true,
+      "detail": {
+        "objectives": [
+          {
+            "id": "enter-city",
+            "completed": false
+          },
+          {
+            "id": "first-collapse",
+            "completed": true
+          },
+          {
+            "id": "level-meridian",
+            "completed": true
+          }
+        ],
+        "chaosBefore": 0,
+        "chaosAfter": 642698,
+        "combo": 1,
+        "heat": 5,
+        "notifications": []
+      }
+    },
+    {
+      "name": "untouched buildings stay untouched after collapse",
+      "ok": true,
+      "detail": {
+        "collateral": [],
+        "beforeDamage": [
+          {
+            "id": 1,
+            "damage": 0
+          },
+          {
+            "id": 2,
+            "damage": 0
+          },
+          {
+            "id": 3,
+            "damage": 0
+          },
+          {
+            "id": 4,
+            "damage": 0
+          },
+          {
+            "id": 5,
+            "damage": 0
+          },
+          {
+            "id": 6,
+            "damage": 0
+          },
+          {
+            "id": 7,
+            "damage": 0
+          },
+          {
+            "id": 8,
+            "damage": 0
+          },
+          {
+            "id": 9,
+            "damage": 0
+          },
+          {
+            "id": 10,
+            "damage": 0
+          },
+          {
+            "id": 11,
+            "damage": 0
+          },
+          {
+            "id": 12,
+            "damage": 0
+          },
+          {
+            "id": 13,
+            "damage": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "building damage stats are coherent",
+      "ok": true,
+      "detail": {
+        "totalChunks": 5970,
+        "statusTotal": 5970,
+        "destroyed": 72,
+        "detached": 701
+      }
+    },
+    {
+      "name": "visual sign/decor review",
+      "ok": null,
+      "detail": {
+        "screenshot": "screenshots/qa/12-rubble.png",
+        "note": "Inspect the captured pixels for floating signs and detached decorations."
+      }
+    },
+    {
+      "name": "traffic cars move",
+      "ok": true,
+      "detail": {
+        "moved": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      }
+    },
+    {
+      "name": "NPC crowd is present",
+      "ok": true,
+      "detail": {
+        "npcEntities": 20
+      }
+    },
+    {
+      "name": "pedestrians move",
+      "ok": true,
+      "detail": {
+        "moved": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      }
+    },
+    {
+      "name": "starting car prompt appears",
+      "ok": true,
+      "detail": {
+        "prompt": {
+          "key": "E",
+          "text": "STEAL Muscle 1"
+        }
+      }
+    },
+    {
+      "name": "E enters the starting car",
+      "ok": true,
+      "detail": {
+        "mode": "vehicle",
+        "vehicleId": 1
+      }
+    },
+    {
+      "name": "car accelerates and moves",
+      "ok": true,
+      "detail": {
+        "distanceMeters": 15.53,
+        "speedKmh": 54.368161819168904
+      }
+    },
+    {
+      "name": "speedometer HUD is active",
+      "ok": true,
+      "detail": {
+        "speedKmh": 54.368161819168904,
+        "gear": 2
+      }
+    },
+    {
+      "name": "A/D steering changes vehicle heading",
+      "ok": true,
+      "detail": {
+        "before": -1.5707963267948966,
+        "after": -1.2568939492759323
+      }
+    },
+    {
+      "name": "handbrake produces skid or braking",
+      "ok": true,
+      "detail": {
+        "speedKmh": 69.97879211783201,
+        "skidding": true
+      }
+    },
+    {
+      "name": "brake reduces speed",
+      "ok": true,
+      "detail": {
+        "before": 69.97879211783201,
+        "after": 28.34456522189852
+      }
+    },
+    {
+      "name": "E exits the car",
+      "ok": true,
+      "detail": {
+        "mode": "foot"
+      }
+    },
+    {
+      "name": "traffic car can be stolen",
+      "ok": true,
+      "detail": {
+        "expectedId": 2,
+        "actualId": 2,
+        "mode": "vehicle"
+      }
+    },
+    {
+      "name": "driving into a facade damages structure",
+      "ok": true,
+      "detail": {
+        "damageBefore": 0,
+        "damageAfter": 0.0012048192771084338,
+        "carPosition": {
+          "x": 0.1493104976238704,
+          "y": 1.5659597907734282,
+          "z": 6.809438721238897
+        }
+      }
+    },
+    {
+      "name": "facade impact damages the vehicle without unexpected explosion",
+      "ok": true,
+      "detail": {
+        "hpBefore": 240,
+        "hpAfter": 189.942630327394,
+        "destroyed": false,
+        "screen": "playing",
+        "position": {
+          "x": 0.1493104976238704,
+          "y": 1.5659597907734282,
+          "z": 6.809438721238897
+        }
+      }
+    },
+    {
+      "name": "HUD audio button is the pointer hit target",
+      "ok": true,
+      "detail": {
+        "id": "btn-audio",
+        "rect": {
+          "x": 1303.1875,
+          "y": 305.59375,
+          "width": 54.40625,
+          "height": 22
+        }
+      }
+    },
+    {
+      "name": "P pauses the game",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "pause audio toggle works",
+      "ok": true,
+      "detail": {
+        "before": true,
+        "after": false
+      }
+    },
+    {
+      "name": "pause music toggle works",
+      "ok": true,
+      "detail": {
+        "before": true,
+        "after": false
+      }
+    },
+    {
+      "name": "quality toggle works",
+      "ok": true,
+      "detail": {
+        "before": "high",
+        "after": "low"
+      }
+    },
+    {
+      "name": "sensitivity slider updates game setting",
+      "ok": true,
+      "detail": {
+        "sensitivity": 1.5,
+        "output": "1.50×"
+      }
+    },
+    {
+      "name": "resume button returns to play",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "HUD audio button click works when unlocked",
+      "ok": true,
+      "detail": {
+        "before": true,
+        "after": false
+      }
+    },
+    {
+      "name": "HUD music button click works when unlocked",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "HUD pause button works",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "P resumes from pause",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "Escape pauses the game",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "Escape resumes the game",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "minimap player marker updates",
+      "ok": true,
+      "detail": {
+        "before": {
+          "x": 2.5,
+          "z": 31
+        },
+        "after": {
+          "x": 12,
+          "z": 38
+        }
+      }
+    },
+    {
+      "name": "lethal blast opens death screen",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "respawn restores health and control",
+      "ok": true,
+      "detail": {
+        "hp": 100,
+        "dead": false
+      }
+    },
+    {
+      "name": "HUD fits 1280x800 without overflow",
+      "ok": true,
+      "detail": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scroll": {
+          "width": 1280,
+          "height": 800
+        },
+        "rects": {
+          "hud": {
+            "x": 0,
+            "y": 0,
+            "right": 1280,
+            "bottom": 800,
+            "width": 1280,
+            "height": 800
+          },
+          "objective-card": {
+            "x": 470,
+            "y": 20,
+            "right": 810,
+            "bottom": 178.28125,
+            "width": 340,
+            "height": 158.28125
+          },
+          "minimap": {
+            "x": 1069,
+            "y": 87.59375,
+            "right": 1249,
+            "bottom": 267.59375,
+            "width": 180,
+            "height": 180
+          },
+          "weapon-card": {
+            "x": 1006,
+            "y": 612.21875,
+            "right": 1256,
+            "bottom": 776,
+            "width": 250,
+            "height": 163.78125
+          },
+          "health-panel": {
+            "x": 24,
+            "y": 653,
+            "right": 314,
+            "bottom": 776,
+            "width": 290,
+            "height": 123
+          },
+          "speedometer": {
+            "x": 0,
+            "y": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "hud-controls": {
+            "x": 1060,
+            "y": 299.59375,
+            "right": 1256,
+            "bottom": 333.59375,
+            "width": 196,
+            "height": 34
+          }
+        }
+      }
+    },
+    {
+      "name": "HUD fits 1920x1080 without overflow",
+      "ok": true,
+      "detail": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "scroll": {
+          "width": 1920,
+          "height": 1080
+        },
+        "rects": {
+          "hud": {
+            "x": 0,
+            "y": 0,
+            "right": 1920,
+            "bottom": 1080,
+            "width": 1920,
+            "height": 1080
+          },
+          "objective-card": {
+            "x": 765,
+            "y": 20,
+            "right": 1155,
+            "bottom": 178.28125,
+            "width": 390,
+            "height": 158.28125
+          },
+          "minimap": {
+            "x": 1709,
+            "y": 87.59375,
+            "right": 1889,
+            "bottom": 267.59375,
+            "width": 180,
+            "height": 180
+          },
+          "weapon-card": {
+            "x": 1616,
+            "y": 892.21875,
+            "right": 1896,
+            "bottom": 1056,
+            "width": 280,
+            "height": 163.78125
+          },
+          "health-panel": {
+            "x": 24,
+            "y": 933,
+            "right": 314,
+            "bottom": 1056,
+            "width": 290,
+            "height": 123
+          },
+          "speedometer": {
+            "x": 0,
+            "y": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "hud-controls": {
+            "x": 1700,
+            "y": 299.59375,
+            "right": 1896,
+            "bottom": 333.59375,
+            "width": 196,
+            "height": 34
+          }
+        }
+      }
+    },
+    {
+      "name": "performance samples",
+      "ok": null,
+      "detail": {
+        "samples": [
+          {
+            "fps": 59.978333425817674,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "geometries": 64,
+            "textures": 34,
+            "chunks": 5970,
+            "activeDebris": 0,
+            "pixelRatio": 1,
+            "heap": 123534504,
+            "at": 7445.5
+          },
+          {
+            "fps": 60.002311592438225,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "geometries": 64,
+            "textures": 34,
+            "chunks": 5970,
+            "activeDebris": 0,
+            "pixelRatio": 1,
+            "heap": 112929456,
+            "at": 7947.399999976158
+          },
+          {
+            "fps": 59.999494483615905,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "geometries": 64,
+            "textures": 34,
+            "chunks": 5970,
+            "activeDebris": 0,
+            "pixelRatio": 1,
+            "heap": 129131252,
+            "at": 8449.59999999404
+          },
+          {
+            "fps": 60.02519066370939,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "geometries": 64,
+            "textures": 34,
+            "chunks": 5970,
+            "activeDebris": 0,
+            "pixelRatio": 1,
+            "heap": 116454356,
+            "at": 8951.299999982119
+          },
+          {
+            "fps": 60.00656745054865,
+            "calls": 1,
+            "triangles": 2,
+            "points": 0,
+            "geometries": 64,
+            "textures": 34,
+            "chunks": 5970,
+            "activeDebris": 0,
+            "pixelRatio": 1,
+            "heap": 128946544,
+            "at": 9456.59999999404
+          }
+        ]
+      }
+    },
+    {
+      "name": "renderer.info scope",
+      "ok": null,
+      "detail": {
+        "note": "The debug bridge reads renderer.info after the final post-process pass. Calls/triangles describe that pass, not total scene complexity."
+      }
+    },
+    {
+      "name": "renderer produces frames and finite memory stats",
+      "ok": true,
+      "detail": {
+        "first": {
+          "fps": 59.978333425817674,
+          "calls": 1,
+          "triangles": 2,
+          "points": 0,
+          "geometries": 64,
+          "textures": 34,
+          "chunks": 5970,
+          "activeDebris": 0,
+          "pixelRatio": 1,
+          "heap": 123534504,
+          "at": 7445.5
+        },
+        "last": {
+          "fps": 60.00656745054865,
+          "calls": 1,
+          "triangles": 2,
+          "points": 0,
+          "geometries": 64,
+          "textures": 34,
+          "chunks": 5970,
+          "activeDebris": 0,
+          "pixelRatio": 1,
+          "heap": 128946544,
+          "at": 9456.59999999404
+        }
+      }
+    },
+    {
+      "name": "restart reloads to a clean title",
+      "ok": true,
+      "detail": {
+        "screen": "title",
+        "chaos": 0
+      }
+    },
+    {
+      "name": "no console or page errors during QA",
+      "ok": true,
+      "detail": {
+        "consoleErrors": [],
+        "pageErrors": []
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "evidence": {
+    "screenshots": [
+      "screenshots/qa/01-title.png",
+      "screenshots/qa/02-playing-start.png",
+      "screenshots/qa/03-wall-collision.png",
+      "screenshots/qa/04-meridian-interior.png",
+      "screenshots/qa/05-meridian-stairs.png",
+      "screenshots/qa/06-upper-floor.png",
+      "screenshots/qa/07-second-building.png",
+      "screenshots/qa/08-rocket-impact.png",
+      "screenshots/qa/09-rocket-aftermath.png",
+      "screenshots/qa/10-debug-explosion.png",
+      "screenshots/qa/11-collapse-start.png",
+      "screenshots/qa/12-rubble.png",
+      "screenshots/qa/13-driving.png",
+      "screenshots/qa/14-vehicle-facade.png",
+      "screenshots/qa/15-paused.png",
+      "screenshots/qa/16-dead.png",
+      "screenshots/qa/17-hud-1280.png",
+      "screenshots/qa/18-hud-1920.png"
+    ],
+    "performance": [
+      {
+        "fps": 59.978333425817674,
+        "calls": 1,
+        "triangles": 2,
+        "points": 0,
+        "geometries": 64,
+        "textures": 34,
+        "chunks": 5970,
+        "activeDebris": 0,
+        "pixelRatio": 1,
+        "heap": 123534504,
+        "at": 7445.5
+      },
+      {
+        "fps": 60.002311592438225,
+        "calls": 1,
+        "triangles": 2,
+        "points": 0,
+        "geometries": 64,
+        "textures": 34,
+        "chunks": 5970,
+        "activeDebris": 0,
+        "pixelRatio": 1,
+        "heap": 112929456,
+        "at": 7947.399999976158
+      },
+      {
+        "fps": 59.999494483615905,
+        "calls": 1,
+        "triangles": 2,
+        "points": 0,
+        "geometries": 64,
+        "textures": 34,
+        "chunks": 5970,
+        "activeDebris": 0,
+        "pixelRatio": 1,
+        "heap": 129131252,
+        "at": 8449.59999999404
+      },
+      {
+        "fps": 60.02519066370939,
+        "calls": 1,
+        "triangles": 2,
+        "points": 0,
+        "geometries": 64,
+        "textures": 34,
+        "chunks": 5970,
+        "activeDebris": 0,
+        "pixelRatio": 1,
+        "heap": 116454356,
+        "at": 8951.299999982119
+      },
+      {
+        "fps": 60.00656745054865,
+        "calls": 1,
+        "triangles": 2,
+        "points": 0,
+        "geometries": 64,
+        "textures": 34,
+        "chunks": 5970,
+        "activeDebris": 0,
+        "pixelRatio": 1,
+        "heap": 128946544,
+        "at": 9456.59999999404
+      }
+    ],
+    "notes": []
+  }
+}
